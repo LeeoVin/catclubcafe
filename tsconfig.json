@@ -1,0 +1,27 @@
+{
+	"compilerOptions": {
+		"allowJs": true,
+		"module": "ESNext",
+		"moduleResolution": "bundler",
+		"jsx": "react-jsx",
+		"strict": true,
+		"isolatedModules": true,
+		"target": "ESNext",
+		"esModuleInterop": true,
+		"forceConsistentCasingInFileNames": true,
+		"noEmit": true,
+		"verbatimModuleSyntax": true,
+		"skipLibCheck": true,
+		"paths": {
+			"@/*": ["./resources/js/*"],
+			"~/*": ["./resources/css/*"],
+			"ziggy-js": ["./vendor/tightenco/ziggy"]
+		}
+	},
+	"include": [
+		"resources/css/**/*.css",
+		"resources/js/**/*.ts",
+		"resources/js/**/*.tsx",
+		"resources/js/**/*.d.ts"
+	]
+}

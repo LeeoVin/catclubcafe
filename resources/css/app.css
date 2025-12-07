@@ -1,0 +1,51 @@
+:root {
+	@mixin light-root {
+		--background-color: #e8dfd8;
+		--mantine-color-body: #f2ece7;
+		--mantine-color-text: #2c2223;
+		--text-color: #2c2223;
+		--border-color: #c9bbb0;
+
+		--nl-hover: var(--background-color);
+		--menu-item-hover: var(--background-color);
+	}
+
+	@mixin dark-root {
+		--background-color: var(--mantine-color-dark-8);
+		--mantine-color-text: #e8dfd8;
+		--text-color: #e8dfd8;
+	}
+}
+
+body,
+main {
+	background-color: var(--background-color);
+}
+
+main {
+	padding-bottom: 0 !important;
+}
+
+th {
+	white-space: nowrap;
+}
+
+@media print {
+	body * {
+		visibility: hidden;
+	}
+
+	/* Show only the printable area */
+	#receipt,
+	#receipt * {
+		visibility: visible;
+	}
+
+	/* Ensure that the printable area appears in the correct position */
+	#receipt {
+		position: absolute;
+		top: 0;
+		left: 0;
+		width: 100%;
+	}
+}
